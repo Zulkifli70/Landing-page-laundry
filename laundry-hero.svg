@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Fresh laundry illustration</title>
+  <desc id="desc">A clean white and blue illustration of a front-loading washing machine, folded towels, bubbles, and a floating shirt.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="142" y1="101" x2="837" y2="664" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FAFF"/>
+      <stop offset="1" stop-color="#E8F4FF"/>
+    </linearGradient>
+    <linearGradient id="machine" x1="298" y1="148" x2="678" y2="623" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF3FA"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="373" y1="315" x2="604" y2="547" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF3FF"/>
+      <stop offset="1" stop-color="#8CCCF3"/>
+    </linearGradient>
+    <filter id="shadow" x="197" y="96" width="583" height="616" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.17 0 0 0 0 0.39 0 0 0 0 0.57 0 0 0 0.13 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="720" rx="36" fill="url(#backdrop)"/>
+  <circle cx="776" cy="165" r="78" fill="#D7EEFF" opacity=".7"/>
+  <circle cx="172" cy="513" r="106" fill="#E0F2FF" opacity=".8"/>
+  <path d="M0 582c129-42 238-39 345 5 114 46 220 53 337 14 108-36 191-37 278-6v125H0V582Z" fill="#F9FCFF"/>
+  <ellipse cx="489" cy="641" rx="215" ry="24" fill="#B9D9EE" opacity=".35"/>
+
+  <!-- Floating bubbles -->
+  <circle cx="224" cy="185" r="18" fill="#fff" stroke="#A9D9F5" stroke-width="3"/>
+  <circle cx="221" cy="182" r="5" fill="#fff"/>
+  <circle cx="735" cy="276" r="13" fill="#fff" stroke="#A9D9F5" stroke-width="3"/>
+  <circle cx="731" cy="272" r="4" fill="#fff"/>
+  <circle cx="797" cy="384" r="9" fill="#fff" stroke="#B8E1F8" stroke-width="3"/>
+  <circle cx="293" cy="275" r="8" fill="#fff" stroke="#B8E1F8" stroke-width="3"/>
+  <path d="M766 217c8 13 8 20 0 28-8-8-8-15 0-28Z" fill="#75BCE8" opacity=".8"/>
+  <path d="M185 319c7 11 7 17 0 24-7-7-7-13 0-24Z" fill="#75BCE8" opacity=".65"/>
+
+  <!-- Washing machine -->
+  <g filter="url(#shadow)">
+    <rect x="276" y="132" width="408" height="478" rx="34" fill="url(#machine)" stroke="#C7D9E7" stroke-width="4"/>
+    <path d="M278 166c0-18 14-32 32-32h340c18 0 32 14 32 32v71H278v-71Z" fill="#fff"/>
+    <path d="M278 237h404" stroke="#D7E4EE" stroke-width="3"/>
+    <rect x="309" y="165" width="92" height="40" rx="12" fill="#F4F9FC" stroke="#D6E3EC" stroke-width="3"/>
+    <circle cx="332" cy="185" r="6" fill="#64AFE0"/>
+    <circle cx="353" cy="185" r="6" fill="#B7D5E8"/>
+    <circle cx="375" cy="185" r="6" fill="#B7D5E8"/>
+    <circle cx="627" cy="184" r="24" fill="#F8FBFD" stroke="#CCDCE8" stroke-width="4"/>
+    <circle cx="627" cy="184" r="14" fill="#E7F4FC"/>
+    <path d="M623 174a12 12 0 0 1 13 7" stroke="#57A8DC" stroke-width="3" stroke-linecap="round"/>
+    <rect x="304" y="263" width="352" height="319" rx="28" fill="#F5FAFD" stroke="#D5E3ED" stroke-width="4"/>
+    <circle cx="480" cy="422" r="126" fill="#D7E7F1"/>
+    <circle cx="480" cy="422" r="111" fill="#B9D0DF"/>
+    <circle cx="480" cy="422" r="99" fill="url(#glass)"/>
+    <path d="M410 453c18-42 53-34 75-8 15 18 42 23 68-1-5 48-37 77-76 77-41 0-71-26-67-68Z" fill="#fff" opacity=".95"/>
+    <path d="M428 477c20-18 39-19 59-3 18 14 39 13 55 3-14 31-40 48-68 43-22-4-39-20-46-43Z" fill="#68B5E4"/>
+    <path d="M425 345c27-29 74-42 111-28" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+    <circle cx="377" cy="320" r="8" fill="#fff" opacity=".9"/>
+    <circle cx="397" cy="306" r="5" fill="#fff" opacity=".8"/>
+    <path d="M343 609v12m274-12v12" stroke="#B5C9D8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Folded towels -->
+  <g>
+    <path d="M570 505h185c15 0 27 12 27 27v30H543v-30c0-15 12-27 27-27Z" fill="#68B4E5"/>
+    <path d="M575 515h174" stroke="#9DD4F3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M547 558h224c13 0 23 10 23 23v23H524v-23c0-13 10-23 23-23Z" fill="#fff" stroke="#D6E7F1" stroke-width="3"/>
+    <path d="M548 569h198" stroke="#DCEAF3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M563 604h207c13 0 24 11 24 24v20H539v-20c0-13 11-24 24-24Z" fill="#A8D8F3"/>
+    <path d="M566 615h188" stroke="#D8F0FF" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Small folded shirt -->
+  <path d="m196 439 33-24 28 9 24-9 34 24-18 24-17-12v68h-50v-68l-17 12-17-24Z" fill="#fff" stroke="#7CBDE4" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m229 415 28 9 24-9-13 27h-26l-13-27Z" fill="#DCEFFC" stroke="#7CBDE4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M249 447v59" stroke="#B4DDF4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="250" cy="461" r="2.5" fill="#559BC9"/>
+  <circle cx="250" cy="475" r="2.5" fill="#559BC9"/>
+  <circle cx="250" cy="489" r="2.5" fill="#559BC9"/>
+
+  <path d="M771 484c15-17 29-17 43 0" stroke="#5FAFDF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M792 462v44" stroke="#5FAFDF" stroke-width="5" stroke-linecap="round"/>
+</svg>
